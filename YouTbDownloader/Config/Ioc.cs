@@ -4,6 +4,7 @@ using YouTbDownloader.application;
 using YouTbDownloader.Conversor.Application.Services;
 using YouTbDownloader.Conversor.Entities.Interfaces;
 using YouTbDownloader.Infrastructure;
+using YouTbDownloader.Shared.infrastructure;
 
 namespace YouTbDownloader.Config;
 
@@ -15,8 +16,9 @@ public class Ioc
             .AddTransient<Application>()
             .AddTransient<IYtDlpService, YtDlp>()
             .AddTransient<ICommandExecute, CommandExecute>()
+            .AddTransient<ICommandExecuteService, CommandExecuteService>()
+            .AddTransient<HttpClientDownload>()
             .AddTransient<IYtDlpSetupService, YtDlpSetupService>()
-            .AddTransient<IYtDlpService, YtDlpService>()
             .AddTransient<IFFmpeg>((provider) =>
             {
                 var commandExecute = provider.GetRequiredService<ICommandExecute>();

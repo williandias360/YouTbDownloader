@@ -18,8 +18,8 @@ public class CommandExecute : ICommandExecute
                 RedirectStandardError = true,
                 UseShellExecute = false,
                 CreateNoWindow = true,
-                StandardOutputEncoding = System.Text.Encoding.Latin1,
-                StandardErrorEncoding = System.Text.Encoding.Latin1,
+                StandardOutputEncoding = System.Text.Encoding.UTF8,
+                StandardErrorEncoding = System.Text.Encoding.UTF8,
             }
         };
 

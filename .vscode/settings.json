@@ -1,0 +1,17 @@
+{
+  "chat.tools.terminal.autoApprove": {
+    "/^dotnet run(\\s|$)/": true,
+    "/^dotnet test(\\s|$)/": true,
+    "/^npx tsc(\\s|$)/": true,
+    "/^node(\\s|$)/": true,
+    "/^git status(\\s|$)/": true,
+    "/^git diff(\\s|$)/": true,
+    "/^git add(\\s|$)/": true,
+    "/^git commit(\\s|$)/": true,
+    "/^git push(\\s|$)/": false,
+    "/^git push --force/": false,
+    "/^rm\\s+-rf/": false,
+    "/^sudo(\\s|$)/": false,
+    "/^(cat|less|more|head|tail|grep|rg|sed|awk)\\b.*\\.env/": false
+  }
+}

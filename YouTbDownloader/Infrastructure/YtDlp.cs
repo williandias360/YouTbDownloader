@@ -32,6 +32,7 @@ public class YtDlp(ICommandExecute _commandExecute, IFFmpeg _ffMpeg) : IYtDlpSer
         response.Content.CopyTo(fs, null, default);
             
         GrantedPermission(targetPath);
+        _ytDlpPath = targetPath;
 
         return targetPath;
     }
